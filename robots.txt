@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /logos.html
 
 Sitemap: https://riamochoix.pages.dev/sitemap.xml
