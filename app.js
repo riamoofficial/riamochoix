@@ -74,7 +74,7 @@ function recommend(){
   prods.forEach(function(p){
     var s=parseFloat(p.dataset.score);
     if(p.dataset.budget===qa.budget)s+=4;
-    if(p.dataset.os===qa.os||p.dataset.os==='both')s+=3;
+    if(p.dataset.os===qa.os)s+=4;else if(p.dataset.os==='both')s+=2;
     if((' '+p.dataset.besoin+' ').indexOf(' '+qa.need+' ')>-1)s+=3;
     if(qa.os==='ios'&&p.dataset.os==='android')s-=10;
     if(qa.os==='android'&&p.dataset.os==='ios')s-=10;
