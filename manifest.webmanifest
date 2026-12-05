@@ -1,0 +1,19 @@
+{
+  "name": "RIAMO Choix",
+  "short_name": "RIAMO",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "description": "Comparateur indépendant d'écouteurs sans fil à réduction de bruit.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
